@@ -1,0 +1,1 @@
+This is my first Java project. This command-line banking interface simulates standard banking operations through a text based menu. Users can check their balance, deposit funds, and withdraw their funds. 
